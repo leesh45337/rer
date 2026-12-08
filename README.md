@@ -127,28 +127,31 @@ No installation or coding environment required.
 ### Option B — Agent & CLI Environments (Antigravity, Claude Code, Codex, Cursor, Gemini CLI) *(Strongly Recommended for Full Level 6)*
 Use the standard Agent Skill in [`skills/rer/SKILL.md`](skills/rer/SKILL.md):
 1. Copy `skills/rer/` into your agent's skills directory (or install this repository as a skill source).
-2. Point your agent to your local dataset (e.g., `examples/sample_experiment_data.csv`) and `3–5` reference PDFs, then invoke RER.
+2. Point your agent to **your own real experimental dataset** and `3–5` reference PDFs reflecting your intended research direction, then invoke RER.
 3. Because the agent executes Python locally, queries OpenAlex/academic search live to audit 30–50 references, and renders high-DPI figures + `.docx` manuscripts directly, you get the full end-to-end **Level 6** pipeline without web-chat output cutoffs.
 
 ---
 
 ## Quick Practice Test: Experience Full Level 6 Right Away
 
-The fastest way to see RER at full strength is to **start with a practice `Level 6` run** (Excel dataset + `3–5` reference PDFs) and then step backward (`Level 6 → Level 3 → Level 2 → Level 1`) using the fixed transition prompt at the end of the output.
+The best way to experience RER at full strength is to feed in **your own real experimental dataset** together with **`3–5` reference papers that reflect the analytical direction and framing you want to pursue**, start at **`Level 6`**, and then step backward (`Level 6 → Level 3 → Level 2 → Level 1`) using the fixed transition prompt at the end of the output.
 
-### 1) What to Prepare
+### 1) What to Prepare (Provided by You)
 1. **RER Workflow**: Load [`skills/rer/SKILL.md`](skills/rer/SKILL.md) in an agent/IDE, or copy the English Master Prompt from [`prompts/rer_master_prompt.md`](prompts/rer_master_prompt.md) into a web chat.
-2. **1 Clean Dataset**: A 1-sheet, 1-2D-table `.xlsx` or `.csv` file *(for a quick practice run, use [`examples/sample_experiment_data.csv`](examples/sample_experiment_data.csv) right out of this repo)*.
-3. **3–5 Reference Papers**: Attach `3–5` relevant peer-reviewed PDFs *(optional — if `0` are attached, RER automatically builds the 4–5 block routine analytical battery)*.
+2. **Your Own Real Experimental Dataset (1 file)**: An `.xlsx` or `.csv` file from your own experiment formatted as a **1-sheet, 1-2D-table** dataset.
+3. **3–5 Reference Papers Reflecting Your Intended Direction *(User-Supplied — Not Included in This Repo)***: This repository does **not** bundle reference paper PDFs. Please attach `3–5` peer-reviewed PDFs from your own field whose statistical methods, framing, and journal style match the direction you want to take *(if none are attached, RER automatically builds a 4–5 block routine analytical battery from `0` papers)*.
 
-### 2) Copy-Paste Practice Prompt (Attach Excel + 3–5 Reference PDFs)
+> **Note on the Synthetic Sample File (`examples/sample_experiment_data.csv`)**:
+> [`examples/sample_experiment_data.csv`](examples/sample_experiment_data.csv) is an artificially generated **mock dataset** and cannot yield real scientific insights. It is **not recommended** for evaluating RER's real analytical power — use it only as a last-resort dry run if you currently have zero experimental data on hand and simply want to see how the workflow steps operate.
+
+### 2) Copy-Paste Practice Prompt (Attach Your Own Experimental File + 3–5 Reference PDFs)
 ```text
-Start the RER workflow using the attached Excel/CSV dataset (sample_experiment_data.csv)
-and the 3–5 attached reference papers.
+Start the RER workflow using my attached real experimental dataset and the 3–5 attached
+reference papers that reflect the research direction and analytical framing I want to pursue.
 
-- Prior Reference Papers: Follow the statistical conventions and terminology of the 3–5 attached papers.
+- Prior Reference Papers: Prioritize the statistical methods, narrative framing, and terminology of my 3–5 attached papers.
 - Starting Level: Level 6 (Full Original Article — 3-Pass assembly + 30–50 verified references).
-- Experimental Protocol Source: Path C (Excel-only practice run; mark assumed lab specs with illustrative tags).
+- Experimental Protocol Source: Path C (Excel-only test; mark assumed lab specs with illustrative tags — switch to Path A if you also attach your real lab protocol notes).
 - Target Journal Style: Default (JACS Original Article narrative prose).
 
 (Optional tip for web chat to prevent output-length truncation:

@@ -38,7 +38,7 @@ Twenty-one filter brews (`Ultra_Light` $n = 3$, `Light` $n = 6$, `Medium` $n = 6
    - **`[RESEARCHER CHECK REQUIRED]` (Measurement Error Boundary)**: `Light` vs. `Medium` TDS differed by $+0.030\%$ ($1.345\%$ vs. $1.375\%$, $p = 0.0195$), which sits right at typical handheld digital coffee refractometer repeatability ($\pm 0.02\text{–}0.03\%$ TDS). Verify instrument calibration before emphasizing TDS alone over EY ($+1.033\%, p = 0.0001$).
 
 ### Discussion & Conclusion (Condensed)
-Intermediate roast development (`Medium` to `Light`, Agtron ~59–75; EY ~19.7–20.8%) maximizes perceived sweetness and acidity while containing bitterness, supporting a quadratic optimum rather than a monotonic "higher extraction is better" or "lighter is always better" rule. Future trials should replicate the `Ultra_Light` cohort to $n \ge 6$, randomize brew order to rule out panel drift, and measure refractometer replicate variance explicitly.
+Intermediate roast development (`Medium` to `Light`, Agtron ≈ 59–75; EY ≈ 19.7–20.8%) maximizes perceived sweetness and acidity while containing bitterness, supporting a quadratic optimum rather than a monotonic "higher extraction is better" or "lighter is always better" rule. Future trials should replicate the `Ultra_Light` cohort to $n \ge 6$, randomize brew order to rule out panel drift, and measure refractometer replicate variance explicitly.
 
 ### References (Provenance-Tagged)
 - `[Suggested Reference — Verify Full Text Before Citation]` Specialty Coffee Association (SCA). *Coffee Brewing Control Chart & Gold Cup Standards* (optimal EY 18–22%, TDS 1.15–1.45%).

@@ -231,4 +231,22 @@ rer/
 - **저장소**: [github.com/leesh45337/rer](https://github.com/leesh45337/rer)
 - **DOI**: [10.5281/zenodo.24977075](https://doi.org/10.5281/zenodo.24977075)
 - **라이선스**: [Apache License 2.0](LICENSE)
-- **인용**: 연구, 강의, 연구실 세미나에 RER 워크플로우를 활용하실 경우 공식 DOI([`10.5281/zenodo.24977075`](https://doi.org/10.5281/zenodo.24977075)), GitHub의 **"Cite this repository"** 버튼, 또는 [`CITATION.cff`](CITATION.cff) 메타데이터를 참조해 주세요.
+- **인용**: 연구, 강의, 연구실 세미나에 RER 워크플로우를 활용하실 경우 공식 DOI([`10.5281/zenodo.24977075`](https://doi.org/10.5281/zenodo.24977075)), GitHub의 **"Cite this repository"** 버튼, 또는 아래 인용 형식을 그대로 복사해 사용해 주세요.
+
+**APA 형식**
+```text
+Lee, S.-H. (2026). RER: Reverse Engineering Research — An Open 6-Level AI-Assisted Scientific Research Workflow (Version 1.1.1). Science Coffee Institute (SCI). https://doi.org/10.5281/zenodo.24977075
+```
+
+**BibTeX 형식**
+```bibtex
+@software{lee_2026_rer,
+  author       = {Lee, Seung-Hun},
+  title        = {{RER: Reverse Engineering Research — An Open 6-Level AI-Assisted Scientific Research Workflow}},
+  year         = 2026,
+  publisher    = {Zenodo},
+  version      = {1.1.1},
+  doi          = {10.5281/zenodo.24977075},
+  url          = {https://doi.org/10.5281/zenodo.24977075}
+}
+```

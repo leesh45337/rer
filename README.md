@@ -229,4 +229,22 @@ Click [`examples/walkthrough_L6_to_L1.md`](examples/walkthrough_L6_to_L1.md) to 
 - **Repository**: [github.com/leesh45337/rer](https://github.com/leesh45337/rer)
 - **DOI**: [10.5281/zenodo.24977075](https://doi.org/10.5281/zenodo.24977075)
 - **License**: Released under the [Apache License 2.0](LICENSE).
-- **Citation**: If RER helps your research, coursework, or lab training, please cite this repository using its DOI ([`10.5281/zenodo.24977075`](https://doi.org/10.5281/zenodo.24977075)), GitHub's **"Cite this repository"** button, or [`CITATION.cff`](CITATION.cff).
+- **Citation**: If RER helps your research, coursework, or lab training, please cite this repository using its DOI ([`10.5281/zenodo.24977075`](https://doi.org/10.5281/zenodo.24977075)), GitHub's **"Cite this repository"** button, or the copy-paste formats below:
+
+**APA**
+```text
+Lee, S.-H. (2026). RER: Reverse Engineering Research — An Open 6-Level AI-Assisted Scientific Research Workflow (Version 1.1.1). Science Coffee Institute (SCI). https://doi.org/10.5281/zenodo.24977075
+```
+
+**BibTeX**
+```bibtex
+@software{lee_2026_rer,
+  author       = {Lee, Seung-Hun},
+  title        = {{RER: Reverse Engineering Research — An Open 6-Level AI-Assisted Scientific Research Workflow}},
+  year         = 2026,
+  publisher    = {Zenodo},
+  version      = {1.1.1},
+  doi          = {10.5281/zenodo.24977075},
+  url          = {https://doi.org/10.5281/zenodo.24977075}
+}
+```

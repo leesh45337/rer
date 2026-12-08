@@ -124,10 +124,57 @@ Level 2~6 전반에서 매 출력 상단에 **`[RER State Anchor]`**를 고정�
 2. 실험 데이터(`.csv` / `.xlsx`)와 선택적 참고논문(`0~10편`)을 첨부해 웹 채팅에 붙여넣습니다.
 3. **Step 0** 질문에 답한 뒤, 원하는 Level을 오가며 분석·역추적을 진행합니다.
 
-### 방법 B — 에이전트 / CLI 환경 (Antigravity, Claude Code, Codex, Cursor, Gemini CLI)
+### 방법 B — 에이전트 / CLI 환경 (Antigravity, Claude Code, Codex, Cursor, Gemini CLI) *(Level 6 강력 권장)*
 1. [`skills/rer/SKILL.md`](skills/rer/SKILL.md) 표준 Agent Skill을 사용하는 에이전트의 스킬 폴더에 추가합니다.
-2. 로컬 실험 데이터(예: `examples/sample_experiment_data.csv`)를 지정해 RER 워크플로우를 실행합니다.
-3. 에이전트가 로컬에서 직접 Python 코드를 실행·검증하므로, 모든 Level 2~6 수치가 실제 데이터 계산 결과와 100% 일치합니다.
+2. 로컬 실험 데이터(예: `examples/sample_experiment_data.csv`)와 참고논문 PDF를 지정해 RER 워크플로우를 실행합니다.
+3. 에이전트가 로컬에서 직접 Python 코드를 실행하고 실시간 학술 검색(OpenAlex 등)으로 30~50편의 문헌을 검증하며 고해상도 그래프와 `.docx` 원고까지 한 번에 생성합니다.
+
+---
+
+## 실전 테스트 예시: 가장 강력한 Level 6 바로 체험하기
+
+RER의 성능을 가장 확실하게 체감하려면 **가장 강력한 `Level 6`부터 테스트**한 뒤, 결과 맨 아래의 전환 질문에 따라 `Level 3 → Level 2 → Level 1`로 거꾸로 내려오며 역설계 구조를 확인해 보시는 것을 추천합니다.
+
+### 1) 준비물 (연습용)
+1. **RER 워크플로우**: 에이전트 환경이면 [`skills/rer/SKILL.md`](skills/rer/SKILL.md) 로드, 웹 채팅이면 [`prompts/rer_master_prompt.md`](prompts/rer_master_prompt.md)의 한국어 마스터 프롬프트 붙여넣기
+2. **실험 데이터 1개**: 1개 시트·1개 순수 2차원 표로 정리된 `.xlsx` 또는 `.csv` 파일 *(연습 데이터가 없다면 이 저장소의 [`examples/sample_experiment_data.csv`](examples/sample_experiment_data.csv)를 바로 사용하세요)*
+3. **참고논문 3~5편**: 같은 분야의 선행논문 PDF 3~5편 첨부 *(없으면 0편으로도 4~5블록 루틴 분석이 자동 실행됩니다)*
+
+### 2) 실제 입력 예시 (엑셀 + 참고논문 3~5편 첨부 후 그대로 복사·사용)
+```text
+첨부한 엑셀 데이터(sample_experiment_data.csv)와 참고논문 3~5편을 바탕으로
+RER 워크플로우를 시작해 줘.
+
+- 선행논문 반영: 첨부한 참고논문 3~5편의 분석 기법과 서술 관행을 우선 참고
+- 시작 단계: Level 6 (전체 원저 논문 완성 — 3-Pass 조립 및 30~50편 문헌 재검증)
+- 실험 프로토콜: 방식 C (엑셀 단독 테스트이므로 예시 프로토콜 태그 명시)
+- 목표 저널 문체: 기본값 (JACS Original Article 원저 줄글 흐름)
+
+※ (웹 채팅 사용 시 추가 권장) 답변 길이 제한으로 잘리지 않도록
+   1차로 [전체 Python 분석 검증 + 표/그래프 스펙 + 서론~결과]를 출력하고,
+   2차로 [결론 + 30~50편 실존 문헌 검증 + 연구자 감사 패널]로 이어서 완성해 줘.
+```
+
+> **테스트 핵심 팁**: `Level 6` 완성본을 받아본 직후, 맨 아래 전환 질문에 **`"같은 분석 결과를 바탕으로 Level 3으로 내려서 경쟁 해석 후보 3가지를 보여줘"`** 또는 **`"Level 1 Python 코드를 보여줘"`**라고 이어서 물어보세요. 하나의 원고에서 해석·통계표·실행 코드까지 흔들림 없이 역추적되는 RER의 진가를 바로 확인할 수 있습니다.
+
+---
+
+## 어디에서, 어떤 모델로 써야 할까? (Level 6 최소 권장 환경 — 3사 비교)
+
+`Level 1~4`는 일반 웹 채팅에서도 충분히 활용할 수 있지만, **최종 `Level 6`(4~5블록 Python 전수 실행 + 30~50편 실존 문헌·DOI·OA 역검증 + 고해상도 그래프 및 `.docx` 조판)**을 100% 끝까지 발휘하려면 **일반 웹 채팅보다 로컬 에이전트/IDE 환경**(예: Gemini 웹보다 **Google Antigravity**, ChatGPT 웹보다 **OpenAI Codex**, Claude 웹보다 **Claude Code**)을 강력히 권장합니다.
+
+| 제공사 | 최우선 추천 환경 *(Full Level 6)* | 웹 채팅 대안 *(분할·경량 Level 6)* | 최소 권장 모델 *(권장 플래그십)* | 최소 사고/추론 단계 *(Reasoning / Thinking)* | 필수 활성화 기능 |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Google (Gemini)** | **Google Antigravity** *(또는 Gemini CLI)* + `SKILL.md` | Gemini 웹 (`gemini.google.com`) + 마스터 프롬프트 | **Gemini Pro / Thinking 계열** *(Antigravity 권장: **Gemini 4 Carbon** 또는 **Orchestrator / Argon**)* | **`High` 이상** *(Pass 6A–6C 권장: **`xHigh`**)* | 로컬 Python 실행(또는 코드 실행) + 실시간 웹/OpenAlex 검색 |
+| **OpenAI (ChatGPT)** | **OpenAI Codex** *(CLI / IDE / Cloud)* + `SKILL.md` | ChatGPT 웹 (`chatgpt.com`, Work / Chat) + 마스터 프롬프트 | **GPT-6 Sol** 이상 *(권장: **GPT-6 Astra / Pro**)* | **Reasoning Effort `high` 이상** *(Pass 6A–6C 권장: **`xhigh` / `max`**)* | Python(Data Analysis) + Web Search |
+| **Anthropic (Claude)** | **Claude Code** *(CLI / IDE)* + `SKILL.md` | Claude 웹/데스크톱 (`claude.ai`) + 마스터 프롬프트 | **Claude Sonnet** 이상 *(권장: **Claude Opus**, 예: 5.5 계열)* | **Extended / Adaptive Thinking ON + `/effort high` 이상** *(권장: **`xhigh` / `max`**)* | 코드 실행(Analysis Tool) + Web Search |
+
+> **모델·사고단계 선택 시 주의사항 (Level 6 기준)**
+> - **경량·고속 모델 제외 권장**: Flash 전용, Instant, Luna/Terra, Haiku 같은 경량 모델이나 사고/추론 끔(`none` / `low`) 모드에서는 4~5블록 통계 교차검증, VIF/Ridge 공선성 감사, `Conclusion → Introduction` 역방향 재정렬, 30~50편 문헌 인용 전수 대조가 축약되거나 생략될 수 있습니다.
+> - **웹 채팅에서 `Level 6`를 돌릴 때**: 한 번의 답변에 4,000단어 원고와 40편 문헌을 모두 담으면 플랫폼 출력 한도에 걸릴 수 있으므로, 위 예시처럼 **2~3턴으로 나누어 출력**하도록 요청하면 완성도가 크게 올라갑니다.
+> - **환경별 기대 산출물 차이**:
+>   - **에이전트/IDE (`Antigravity`, `Codex`, `Claude Code`)**: 실제 로컬 Python 전수 계산 + OpenAlex/학술 API 실시간 30~50편 검증 + 고해상도 PNG 그래프 + 학술지 투고형 `.docx` 파일까지 원스톱 생성.
+>   - **일반 웹 채팅 (`Gemini`, `ChatGPT`, `Claude` 웹)**: 코드 실행·웹 검색 토글이 켜진 상태에서 Markdown 원고와 핵심 표·10~25편 검증 레퍼런스 생성 (검색 미지원 시 DOI 날조 대신 `[문헌검색 재검증 필요]` 슬롯으로 안전하게 표시).
 
 ---
 

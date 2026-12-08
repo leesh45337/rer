@@ -7,8 +7,30 @@ Use this file to run the complete **RER (Reverse Engineering Research) v1.1.0** 
 
 > **Best Practice for Best Results**:
 > 1. **Attach a clean 1-sheet 2D table** (`.xlsx` or `.csv`: Row 1 = headers, Rows 2+ = observations, no merged cells).
-> 2. **Optional**: Also attach your experimental protocol notes (apparatus, suppliers, settings, IRB) and/or `1–10` prior reference PDFs.
+> 2. **Optional**: Also attach your experimental protocol notes (apparatus, suppliers, settings, IRB) and/or `1–10` prior reference PDFs (`3–5` papers recommended for testing Level 6).
 > 3. **Enable Python / Code Interpreter & Web Search** if your chat platform provides them (if unavailable, the prompt automatically triggers safe zero-fabrication fallbacks for both statistics and citations).
+> 4. **For Full Level 6 (30–50 verified refs + high-DPI figures + `.docx`)**, an **Agent / IDE environment** (`Google Antigravity`, `OpenAI Codex`, `Claude Code`) using [`../skills/rer/SKILL.md`](../skills/rer/SKILL.md) is strongly preferred over plain web chat.
+
+---
+
+## Where to Run & Minimum Specs for Full Level 6 (Google, OpenAI, Anthropic)
+
+| Provider | Best Environment *(Full Level 6)* | Web Chat Alternative *(Split Level 6)* | Minimum Model *(Recommended)* | Minimum Reasoning / Thinking | Required Toggles |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Google** | **Google Antigravity** *(or Gemini CLI)* | Gemini web (`gemini.google.com`) | **Gemini Pro / Thinking** *(Antigravity: **Gemini 4 Carbon** / **Orchestrator**)* | **`High`** *(rec. **`xHigh`**)* | Code Execution + Web/OpenAlex Search |
+| **OpenAI** | **OpenAI Codex** *(CLI / IDE / Cloud)* | ChatGPT web (`chatgpt.com`) | **GPT-6 Sol** *(rec. **GPT-6 Astra / Pro**)* | **Effort `high`** *(rec. **`xhigh` / `max`**)* | Python (Data Analysis) + Web Search |
+| **Anthropic** | **Claude Code** *(CLI / IDE)* | Claude web (`claude.ai`) | **Claude Sonnet** *(rec. **Claude Opus**)* | **Extended/Adaptive Thinking + `/effort high`** *(rec. **`xhigh` / `max`**)* | Code Execution + Web Search |
+
+> **Tip**: Avoid lightweight/fast tiers (Flash-only, Instant, Luna/Terra, Haiku) or `none`/`low` reasoning for **Level 6** — they often abbreviate the 4–5 block statistics or 30–50 reference audit. In web chat, ask the model to split `Level 6` across 2 turns to avoid output-length truncation.
+
+### Quick Practice Test Message (Excel + 3–5 Reference PDFs → Level 6)
+
+After pasting the Master Prompt below (or loading `SKILL.md` in Antigravity / Codex / Claude Code), attach your `.xlsx`/`.csv` (or [`../examples/sample_experiment_data.csv`](../examples/sample_experiment_data.csv)) plus `3–5` reference PDFs and send:
+
+- **English Example**:
+  > *"Start RER with the attached Excel/CSV data and 3–5 reference papers. Prioritize the attached papers' methods, start at **Level 6** (3-Pass assembly + 30–50 verified references), use **Path C** (illustrative protocol tags for this Excel-only test), and follow the default **JACS Original Article** prose flow. (In web chat: split into Turn 1 [Stats + Intro–Results] and Turn 2 [Conclusion + Verified References + Audit Panel] so nothing truncates.)"*
+- **한국어 예시**:
+  > *"첨부한 엑셀/CSV 데이터와 참고논문 3~5편으로 RER을 시작해 줘. 첨부 논문의 분석 기법과 용어를 우선 참고하고, 시작 단계는 **Level 6**(3-Pass 조립 + 30~50편 실존 문헌 재검증), 실험 프로토콜은 **방식 C**(엑셀 단독 테스트용 예시 태그 명시), 문체는 기본값(**JACS Original Article** 원저 줄글)으로 진행해 줘. (웹 채팅인 경우 출력 잘림 방지를 위해 1차 [통계·서론~결과], 2차 [결론·문헌검증·감사패널] 2턴으로 나눠 출력해 줘.)"*
 
 ---
 

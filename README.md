@@ -124,11 +124,58 @@ No installation or coding environment required.
 2. Paste it into your web chat alongside your `.csv` / `.xlsx` dataset (and optionally `1–10` reference PDFs).
 3. Answer **Step 0** (Prior papers + Starting Level 1–6) and explore up or down the loop.
 
-### Option B — Agent & CLI Environments (Antigravity, Claude Code, Codex, Cursor, Gemini CLI)
+### Option B — Agent & CLI Environments (Antigravity, Claude Code, Codex, Cursor, Gemini CLI) *(Strongly Recommended for Full Level 6)*
 Use the standard Agent Skill in [`skills/rer/SKILL.md`](skills/rer/SKILL.md):
 1. Copy `skills/rer/` into your agent's skills directory (or install this repository as a skill source).
-2. Point your agent to your local dataset (e.g., `examples/sample_experiment_data.csv`) and invoke RER.
-3. Because the agent can execute Python locally, every Level 2–6 statistic is computed directly from your raw data with zero manual copy-paste.
+2. Point your agent to your local dataset (e.g., `examples/sample_experiment_data.csv`) and `3–5` reference PDFs, then invoke RER.
+3. Because the agent executes Python locally, queries OpenAlex/academic search live to audit 30–50 references, and renders high-DPI figures + `.docx` manuscripts directly, you get the full end-to-end **Level 6** pipeline without web-chat output cutoffs.
+
+---
+
+## Quick Practice Test: Experience Full Level 6 Right Away
+
+The fastest way to see RER at full strength is to **start with a practice `Level 6` run** (Excel dataset + `3–5` reference PDFs) and then step backward (`Level 6 → Level 3 → Level 2 → Level 1`) using the fixed transition prompt at the end of the output.
+
+### 1) What to Prepare
+1. **RER Workflow**: Load [`skills/rer/SKILL.md`](skills/rer/SKILL.md) in an agent/IDE, or copy the English Master Prompt from [`prompts/rer_master_prompt.md`](prompts/rer_master_prompt.md) into a web chat.
+2. **1 Clean Dataset**: A 1-sheet, 1-2D-table `.xlsx` or `.csv` file *(for a quick practice run, use [`examples/sample_experiment_data.csv`](examples/sample_experiment_data.csv) right out of this repo)*.
+3. **3–5 Reference Papers**: Attach `3–5` relevant peer-reviewed PDFs *(optional — if `0` are attached, RER automatically builds the 4–5 block routine analytical battery)*.
+
+### 2) Copy-Paste Practice Prompt (Attach Excel + 3–5 Reference PDFs)
+```text
+Start the RER workflow using the attached Excel/CSV dataset (sample_experiment_data.csv)
+and the 3–5 attached reference papers.
+
+- Prior Reference Papers: Follow the statistical conventions and terminology of the 3–5 attached papers.
+- Starting Level: Level 6 (Full Original Article — 3-Pass assembly + 30–50 verified references).
+- Experimental Protocol Source: Path C (Excel-only practice run; mark assumed lab specs with illustrative tags).
+- Target Journal Style: Default (JACS Original Article narrative prose).
+
+(Optional tip for web chat to prevent output-length truncation:
+Output Part 1 [verified Python statistics + tables/figure specs + Introduction–Results] first,
+then continue in Part 2 with [Conclusion + 30–50 verified references + Researcher Audit Panel].)
+```
+
+> **Try Reverse Tracing Immediately After**: Once the `Level 6` manuscript finishes, reply to the transition prompt with **`"Step down to Level 3 and show 3 competing interpretations of the same verified results"`** or **`"Step down to Level 1 and show the exact Python script"`**. You will see how every manuscript claim traces cleanly back to statistics and executable code.
+
+---
+
+## Recommended Environments, Models & Thinking Levels for Full Level 6 (Big 3 Comparison)
+
+While `Level 1–4` works smoothly in standard web chats, unlocking the **full `Level 6` pipeline** (local 4–5 block Python execution + live OpenAlex/web verification of 30–50 DOIs & OA status + high-DPI figures + `.docx` manuscript export) works **dramatically better in an agentic/IDE environment** (e.g., **Google Antigravity** over plain Gemini web chat, **OpenAI Codex** over standard ChatGPT web, and **Claude Code** over plain Claude web).
+
+| Provider | Best Environment *(Full Level 6)* | Web Chat Alternative *(Split / Lighter Level 6)* | Minimum Model Tier *(Recommended Flagship)* | Minimum Reasoning / Thinking Level | Required Capabilities |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Google (Gemini)** | **Google Antigravity** *(or Gemini CLI)* + `SKILL.md` | Gemini web (`gemini.google.com`) + Master Prompt | **Gemini Pro / Thinking tier** *(Antigravity recommended: **Gemini 4 Carbon** or **Orchestrator / Argon**)* | **`High` minimum** *(Pass 6A–6C recommended: **`xHigh`**)* | Local Python / Code Execution + live Web / OpenAlex search |
+| **OpenAI (ChatGPT)** | **OpenAI Codex** *(CLI / IDE / Cloud)* + `SKILL.md` | ChatGPT web (`chatgpt.com`, Work / Chat) + Master Prompt | **GPT-6 Sol** minimum *(Recommended: **GPT-6 Astra / Pro**)* | **Reasoning Effort `high` minimum** *(Pass 6A–6C recommended: **`xhigh` / `max`**)* | Python (Data Analysis) + Web Search |
+| **Anthropic (Claude)** | **Claude Code** *(CLI / IDE)* + `SKILL.md` | Claude web/desktop (`claude.ai`) + Master Prompt | **Claude Sonnet** minimum *(Recommended: **Claude Opus**, e.g., 5.5 family)* | **Extended / Adaptive Thinking ON + `/effort high` minimum** *(Recommended: **`xhigh` / `max`**)* | Code Execution (Analysis Tool) + Web Search |
+
+> **Practical Notes for Reliable Level 6 Results**
+> - **Avoid lightweight or non-thinking modes for Level 6**: Fast/lightweight tiers (Flash-only, Instant, Luna/Terra, Haiku) or `none`/`low` reasoning effort frequently truncate the 4–5 block multivariate battery, skip VIF/Ridge collinearity follow-ups, or drop citations during `Pass 6C`. Always use a **flagship/upper reasoning tier with `High`+ thinking effort** for Level 6.
+> - **Splitting turns in Web Chat**: Standard web chats often enforce per-message output limits; asking for `Level 6` in 2–3 consecutive turns preserves full analytical depth and citation auditing.
+> - **What changes between Agent/IDE vs. Web Chat**:
+>   - **Agent / IDE (`Antigravity`, `Codex`, `Claude Code`)**: Full local Python computation on your Excel/CSV + live OpenAlex/API auditing of 30–50 references + publication-grade PNG figures + formatted `.docx` manuscript in one workspace.
+>   - **Web Chat (`Gemini`, `ChatGPT`, `Claude` web)**: Markdown manuscript with verified Python tables and ~10–25 live-checked references (when web search is disabled, RER never fabricates DOIs and emits explicit `[Literature Verification Query Needed]` slots instead).
 
 ---
 

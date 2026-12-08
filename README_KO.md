@@ -201,12 +201,17 @@ rer/
 
 ---
 
-## 포함된 샘플 시연 살펴보기
+## 포함된 역추적 구조 시연 살펴보기 (축약 예시 문서)
 
-[`examples/walkthrough_L6_to_L1.md`](examples/walkthrough_L6_to_L1.md)에서 [`examples/sample_experiment_data.csv`](examples/sample_experiment_data.csv)를 대상으로 실제 Python 검증을 거친 전체 역추적 시연을 확인할 수 있습니다.
+[`examples/walkthrough_L6_to_L1.md`](examples/walkthrough_L6_to_L1.md)를 클릭하시면 가상 모의 데이터([`examples/sample_experiment_data.csv`](examples/sample_experiment_data.csv))를 대상으로 실제 Python 검증을 거친 **읽기용 역추적 구조 시연 문서**를 바로 확인하실 수 있습니다.
 - 선형 상관분석에서는 경계선($r = -0.426, p = 0.0542$)으로 보이는 `EY–관능 점수` 관계가 2차 회귀($R^2 = 0.720$)에서 뚜렷한 최적점을 드러내는 과정
 - 소표본 파일럿(`Ultra_Light`, $n = 3, p = 0.0763$)과 굴절계 오차 경계(`Light vs Medium` $\Delta\text{TDS} = 0.030\%$)에 `[RESEARCHER CHECK REQUIRED]`가 자동 작동하는 방식
-- Level 6 논문 문장에서 Level 3 경쟁 해석, Level 2 통계표, Level 1 Python 코드로 이어지는 완전한 역추적 연결
+- Level 6 논문 문장에서 Level 3 경쟁 해석, Level 2 통계표, Level 1 Python 코드로 이어지는 역추적 연결 구조
+
+> **중요 안내 — 이 시연 문서는 '축약(Condensed) 예시'일 뿐 실제 Level 6 출력이 아닙니다**:
+> `walkthrough_L6_to_L1.md`는 `Level 6 → Level 3 → Level 2 → Level 1` 역추적 흐름을 한 페이지에서 빠르게 보여주기 위해, 학술적 의미가 없는 가상 데이터를 바탕으로 서론·방법·고찰을 의도적으로 짧게 **축약(`Condensed`)**해 둔 구조 안내 문서입니다.
+> **실제 RER v1.1.0 `Level 6`는 축약본으로 출력되지 않으며**, 약 3,500–5,000단어 분량의 JACS 원저 학술 줄글, `M&M ↔ R&D` 1:1 소챕터와 표·그래프, `Conclusion → Introduction` 역방향 재정렬, 30–50편의 실존 검증 레퍼런스, 분리된 연구자 감사 패널까지 완전한 논문 초안으로 생성됩니다.
+> 특히 **연구자 본인의 실제 실험 데이터**와 **지향하는 방향성이 담긴 참고논문 3–5편**으로 직접 실행해 보시면, 가상 데이터 시연보다 훨씬 깊이 있고 설득력 높은 결과물을 확인하실 수 있습니다.
 
 ---
 

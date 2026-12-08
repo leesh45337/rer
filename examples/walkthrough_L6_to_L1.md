@@ -1,8 +1,14 @@
 # RER Walkthrough: Reverse-Tracing from Level 6 → Level 3 → Level 2 → Level 1
 
-This walkthrough demonstrates the core value of **RER (Reverse Engineering Research)** on the included coffee roasting & extraction dataset ([`sample_experiment_data.csv`](./sample_experiment_data.csv), $N = 21$ brews across 4 roast levels: `Ultra_Light` $n = 3$, `Light` $n = 6$, `Medium` $n = 6$, `Dark` $n = 6$).
+> [!NOTE]
+> **Important Notice — Condensed Structural Demo Only (Not Actual Full Level 6 Output)**
+> - This document intentionally shows a **condensed excerpt** (`Introduction`, `Materials & Methods`, and `Discussion & Conclusion` shortened to a few sentences each) using an **artificially generated mock dataset** ([`sample_experiment_data.csv`](./sample_experiment_data.csv)) solely to illustrate how RER's reverse-tracing loop (`Level 6 → Level 3 → Level 2 → Level 1`) works on a single page.
+> - **Actual `RER v1.1.0 Level 6` output is NOT condensed**: when run in an agent/IDE environment (e.g., Antigravity, Codex, Claude Code), it produces a full publication-grade Original Article (**3,500–5,000 words** of continuous JACS-style academic prose, 1:1 `M&M ↔ R&D` subchapters with verified tables/figures, backward `Conclusion → Introduction` re-alignment, **30–50 live-verified Open Access / ≥3,000-citation references**, and a separated `[RER Researcher Audit Panel]`).
+> - Because synthetic mock data lacks genuine scientific depth, **running RER directly on your own real experimental dataset together with 3–5 reference papers reflecting your intended direction will produce far richer, more accurate, and scientifically meaningful results** than this brief structural demo.
 
-Every single statistic reported below was computed directly from `sample_experiment_data.csv` via Python. Notice how a researcher can start with a **complete Level 6 manuscript draft**, immediately spot **`[RESEARCHER CHECK REQUIRED]`** flags, and step backward along the **exact same analytical thread** to dissect competing interpretations (**Level 3**), audit the raw result tables (**Level 2**), and inspect the reproducible Python code (**Level 1**).
+This walkthrough demonstrates the core reverse-tracing mechanics of **RER (Reverse Engineering Research)** on the included synthetic coffee roasting & extraction dataset ([`sample_experiment_data.csv`](./sample_experiment_data.csv), $N = 21$ brews across 4 roast levels: `Ultra_Light` $n = 3$, `Light` $n = 6$, `Medium` $n = 6$, `Dark` $n = 6$).
+
+Every single statistic reported below was computed directly from `sample_experiment_data.csv` via Python. Notice how a researcher can start with a **Level 6 manuscript excerpt**, immediately spot **`[RESEARCHER CHECK REQUIRED]`** flags, and step backward along the **exact same analytical thread** to dissect competing interpretations (**Level 3**), audit the raw result tables (**Level 2**), and inspect the reproducible Python code (**Level 1**).
 
 ---
 

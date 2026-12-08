@@ -202,12 +202,14 @@ rer/
 
 ---
 
-## Try the Included Example
+## Read the Structural Walkthrough (Condensed Demo)
 
-Read [`examples/walkthrough_L6_to_L1.md`](examples/walkthrough_L6_to_L1.md) to see a complete, numerically verified demonstration on [`examples/sample_experiment_data.csv`](examples/sample_experiment_data.csv) showing:
+Click [`examples/walkthrough_L6_to_L1.md`](examples/walkthrough_L6_to_L1.md) to read a compact, numerically verified walkthrough on synthetic mock data ([`examples/sample_experiment_data.csv`](examples/sample_experiment_data.csv)) illustrating how the reverse-tracing loop works:
 - How a borderline linear correlation (`ey_pct` vs. sensory, $r = -0.426, p = 0.0542$) hides a strong quadratic optimum ($R^2 = 0.720$),
 - How `[RESEARCHER CHECK REQUIRED]` catches an underpowered pilot group (`Ultra_Light`, $n = 3, p = 0.0763$) and a TDS difference at the refractometer error floor ($\Delta = 0.030\%$),
 - How Level 6 claims trace cleanly down to Level 3 competing hypotheses, Level 2 tables, and Level 1 Python code.
+
+> **Important**: `walkthrough_L6_to_L1.md` is intentionally **condensed** (`Condensed` sections, 3 example refs) on synthetic mock data just to keep the reverse-tracing mechanics easy to read on one page. **Actual `RER v1.1.0 Level 6` output is NOT condensed** — it generates a full Original Article (3,500–5,000 words of continuous prose, 1:1 `M&M ↔ R&D` subchapters with tables/figures, 30–50 live-verified references, and a separated Audit Panel). To experience RER's real scientific power, **run it directly on your own real experimental dataset** with `3–5` reference papers matching your research direction — your results will be substantially stronger and more meaningful than any mock-data demo.
 
 ---
 

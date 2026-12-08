@@ -4,6 +4,7 @@
 
 > **완결된 논문 초안(`Level 6`)에서 다각도 해석 후보(`Level 3`), 검증된 통계 결과표(`Level 2`), 실행 가능한 Python 코드와 원데이터(`Level 1`)까지 역추적하며 AI 개입 수준을 연구자가 직접 조절하는 과학 연구 오픈 워크플로우**
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24977075.svg)](https://doi.org/10.5281/zenodo.24977075)
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 [![Format: Dual (Agent Skill + Web Prompt)](https://img.shields.io/badge/Format-SKILL.md_%2B_Web_Prompt-brightgreen.svg)](#빠른-시작-듀얼-포맷)
 [![Citation: CFF](https://img.shields.io/badge/Citation-CITATION.cff-orange.svg)](CITATION.cff)
@@ -228,5 +229,6 @@ rer/
 - **저자**: 이승훈 (Seung-Hun Lee) — **과학커피연구소 (Science Coffee Institute, SCI)**
 - **YouTube**: [@sciencecoffeeinstitute](https://www.youtube.com/@sciencecoffeeinstitute)
 - **저장소**: [github.com/leesh45337/rer](https://github.com/leesh45337/rer)
+- **DOI**: [10.5281/zenodo.24977075](https://doi.org/10.5281/zenodo.24977075)
 - **라이선스**: [Apache License 2.0](LICENSE)
-- **인용**: 연구, 강의, 연구실 세미나에 RER 워크플로우를 활용하실 경우 GitHub의 **"Cite this repository"** 버튼 또는 [`CITATION.cff`](CITATION.cff) 메타데이터를 참조해 주세요.
+- **인용**: 연구, 강의, 연구실 세미나에 RER 워크플로우를 활용하실 경우 공식 DOI([`10.5281/zenodo.24977075`](https://doi.org/10.5281/zenodo.24977075)), GitHub의 **"Cite this repository"** 버튼, 또는 [`CITATION.cff`](CITATION.cff) 메타데이터를 참조해 주세요.

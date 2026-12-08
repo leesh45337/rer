@@ -4,6 +4,7 @@
 
 > **Trace any AI-drafted scientific claim all the way back to competing interpretations, exact statistical tables, executable Python code, and raw data — while choosing your exact AI involvement level (`Level 1`–`Level 6`).**
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24977075.svg)](https://doi.org/10.5281/zenodo.24977075)
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 [![Format: Dual (Agent Skill + Web Prompt)](https://img.shields.io/badge/Format-SKILL.md_%2B_Web_Prompt-brightgreen.svg)](#quick-start-dual-format)
 [![Citation: CFF](https://img.shields.io/badge/Citation-CITATION.cff-orange.svg)](CITATION.cff)
@@ -226,5 +227,6 @@ Click [`examples/walkthrough_L6_to_L1.md`](examples/walkthrough_L6_to_L1.md) to 
 - **Author**: Seung-Hun Lee — **Science Coffee Institute (SCI)** (*과학커피연구소*)
 - **YouTube**: [@sciencecoffeeinstitute](https://www.youtube.com/@sciencecoffeeinstitute)
 - **Repository**: [github.com/leesh45337/rer](https://github.com/leesh45337/rer)
+- **DOI**: [10.5281/zenodo.24977075](https://doi.org/10.5281/zenodo.24977075)
 - **License**: Released under the [Apache License 2.0](LICENSE).
-- **Citation**: If RER helps your research, coursework, or lab training, please cite this repository using GitHub's **"Cite this repository"** button or [`CITATION.cff`](CITATION.cff).
+- **Citation**: If RER helps your research, coursework, or lab training, please cite this repository using its DOI ([`10.5281/zenodo.24977075`](https://doi.org/10.5281/zenodo.24977075)), GitHub's **"Cite this repository"** button, or [`CITATION.cff`](CITATION.cff).

@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use the RER (Reverse Engineering Research) workflow, skill, or prompt in your research or teaching, please cite it using these metadata."
+type: software
+title: "RER: Reverse Engineering Research — An Open 6-Level AI-Assisted Scientific Research Workflow"
+abstract: "An open scientific research workflow that enables researchers to control AI involvement across six structured levels (from executable Python code at Level 1 to full journal-grade manuscript assembly with backward Introduction re-alignment and verified literature auditing at Level 6) and reverse-trace every claim back to competing interpretations, exact statistical tables, reproducible code, and raw data."
+version: "1.1.0"
+date-released: "2026-12-08"
+license: Apache-2.0
+keywords:
+  - reverse-engineering-research
+  - scientific-workflow
+  - ai-for-science
+  - reproducible-research
+  - human-in-the-loop
+  - agent-skills
+  - prompt-engineering
+authors:
+  - family-names: "Lee"
+    given-names: "Seung-Hun"
+    affiliation: "Science Coffee Institute (SCI)"
+    email: "leesh45337@gmail.com"
+repository-code: "https://github.com/leesh45337/rer"
+url: "https://github.com/leesh45337/rer"

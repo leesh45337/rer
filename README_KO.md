@@ -2,7 +2,7 @@
 
 **[English](README.md)** | **한국어**
 
-> **완결된 논문 초안(`Level 6`)에서 다각도 해석 후보(`Level 3`), 검증된 통계 결과표(`Level 2`), 실행 가능한 Python 코드와 원데이터(`Level 1`)까지 역추적하며 AI 개입 수준을 연구자가 직접 조절하는 과학 연구 오픈 워크플로우**
+> **실험 원데이터 연구(`Track D`)와 원데이터 없는 문헌조사형 연구(`Track L`)를 모두 지원하는 듀얼 트랙 오픈 과학 워크플로우 — 완결된 논문 초안(`Level 6`)에서 경쟁 해석·스토리라인(`Level 3`), 검증된 통계·쟁점근거표(`Level 2`), 실행 가능한 Python·검색 코드(`Level 1`)까지 역추적하며 AI 개입 수준을 연구자가 직접 조절합니다.**
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24977075.svg)](https://doi.org/10.5281/zenodo.24977075)
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
@@ -35,8 +35,29 @@
      sample_experiment_data.csv  →  pandas / scipy / matplotlib 분석 스크립트
 ```
 
-- **숙련 연구자**는 자신의 윤리 기준에 맞춰 `Level 1`(코드) 또는 `Level 2`(결과표)까지만 활용할 수 있습니다.
-- **초보 연구자·대학원생**은 `Level 6` 완결 초안을 먼저 보고 전체 논리 구조를 파악한 뒤, `Level 3 → Level 2 → Level 1`로 거꾸로 내려오며 어떤 근거와 통계로 주장이 구성되는지 **역설계 학습**을 할 수 있습니다.
+- **숙련 연구자**는 자신의 윤리 기준에 맞춰 `Level 1`(코드/검색 쿼리) 또는 `Level 2`(결과표/쟁점표)까지만 활용할 수 있습니다.
+- **초보 연구자·대학원생**은 `Level 6` 완결 초안을 먼저 보고 전체 논리 구조를 파악한 뒤, `Level 3 → Level 2 → Level 1`로 거꾸로 내려오며 어떤 근거와 통계·문헌으로 주장이 구성되는지 **역설계 학습**을 할 수 있습니다.
+
+### 왜 RER을 공개하는가 (Why Make RER Public?)
+현재 학계에는 기묘한 간극이 공존합니다. AI 리터러시가 높은 소수는 이미 AI로 빠르게 논문을 생산하면서도 활용 사실을 숨긴 채 기존 정량적 실적(논문 편수) 시스템에서 이득을 취하는 반면, 다수의 전통 연구자들은 *"AI는 아직 할루시네이션 때문에 멀었다"*며 변화 학습을 미루고 기존의 편수 줄세우기를 유지하고 있습니다. RER은 불투명한 대필을 조장하기 위해서가 아니라 다음 세 가지 목적을 위해 공개합니다.
+1. **이미 도래한 현실의 투명한 공개**: 비전문가도 프롬프트와 에이전트만으로 어디까지 논문 구조를 구현할 수 있는지 정직하게 드러내어 정량적 논문 편수 줄세우기의 한계를 공론화합니다.
+2. **초보 연구자를 위한 역설계 훈련 도구**: 학부 연구생·대학원생이 결과물(`Level 6`)에서 `Level 3 → Level 2 → Level 1`로 내려오며 어느 부분은 AI에 맡길 수 있고 어느 부분은 인간의 성찰이 필요한지 스스로 판단하는 연습을 돕습니다.
+3. **인간 연구자의 새로운 가치 논의**: 단순 텍스트 생산을 넘어, 질문 설계·역설계 감사 및 방어·지적 책임이라는 인간 연구자의 본질적 역할을 함께 재정립하고자 합니다.
+
+---
+
+## 듀얼 트랙 아키텍처 (v2.0 신규 확장)
+
+RER v2.0은 **원데이터 연구(`Track D`)**와 **문헌조사형 연구(`Track L`)**를 하나의 체계로 통합했습니다. 시작 시 번거로운 다중 질문 대신 **단 1개의 빠른 시작 질문**으로 진입합니다: **(A) 완전자동 기본 설정으로 바로 시작**을 고르면 추가 질문 없이 즉시 `Level 6 Full Auto`로 실행되며, **(B) 세부 옵션 직접 선택**을 고를 때만 문헌 규모·실행 모드·언어·최소 인용 수 등을 직접 지정합니다.
+
+| 구분 | **Track D — 원데이터 연구 (`RER-Data`)** | **Track L — 문헌조사형 연구 (`RER-Lit`, v2.0 신규)** |
+| :--- | :--- | :--- |
+| **출발 입력** | 연구자 본인의 실제 2차원 실험·관측 데이터(`.xlsx`/`.csv`) + 선택적 참고논문 `0–10편` | **연구 주제 문장 1개** *(오리지널 실험 데이터 불필요)* |
+| **문헌 규모·비용 통제** | 논문 1편 기준 `30–50편` 실존 검증 (4–5블록 Python 루틴 분석) | **Scale 1 (원저형 `30–50편`)** / **Scale 2 (리뷰형 `80–150편`)** / **Scale 3 (연구자 직접 숫자 입력)** |
+| **Level 6 실행 모드** | 3-Pass 조립 + 실시간 문헌 검증 | **Mode A: `Full Auto` (원스톱 완전자동 "한 방")** 또는 **Mode B: `Guided Gate` (3개 핵심 승인 지점 `◆`)** |
+| **전개 방식** | JACS Original Article 줄글 + `M&M ↔ R&D` 1:1 소챕터 | 수식 실측 기반 **경로 A (IMRaD 데이터형)** vs **경로 B (논지 중심 서술형)** (`Δ ≥ 15` 자동 권고) |
+| **역설계 루프** | `L6 → L3(경쟁 해석) → L2(통계표) → L1(Python 코드)` | `L6 → L4(아웃라인·전문검증) → L3(스토리라인 후보 3개) → L2(쟁점근거표) → L1(검색 쿼리·API 코드)` |
+| **웹 복붙용 프롬프트** | [`prompts/rer_master_prompt.md`](prompts/rer_master_prompt.md) | [`prompts/rer_literature_prompt.md`](prompts/rer_literature_prompt.md) |
 
 ---
 
@@ -121,9 +142,9 @@ Level 2–6 전반에서 매 출력 상단에 **`[RER State Anchor]`**를 고정
 코딩 환경이 없는 일반 연구자와 에이전트·CLI 사용자 모두 동일한 워크플로우를 쓸 수 있도록 **듀얼 포맷**으로 제공합니다.
 
 ### 방법 A — 웹 채팅 (ChatGPT, Gemini, Claude 등, 설치 불필요)
-1. [`prompts/rer_master_prompt.md`](prompts/rer_master_prompt.md) 파일에서 **한국어 마스터 프롬프트**(또는 영문 버전)를 복사합니다.
-2. 연구자 본인의 실제 실험 데이터(`.csv` / `.xlsx`)와 선택적 참고논문(`0–10편`, 직접 준비)을 첨부해 웹 채팅에 붙여넣습니다.
-3. **Step 0** 질문에 답한 뒤, 원하는 Level을 오가며 분석·역추적을 진행합니다.
+1. **원데이터 연구(Track D)**는 [`prompts/rer_master_prompt.md`](prompts/rer_master_prompt.md), **문헌조사형 연구(Track L)**는 [`prompts/rer_literature_prompt.md`](prompts/rer_literature_prompt.md)에서 한국어(또는 영문) 마스터 프롬프트를 복사합니다.
+2. 원데이터(`.csv`/`.xlsx`)와 참고논문(`0–10편`, 직접 준비)을 첨부하거나(Track D), 연구 주제 문장을 입력합니다(Track L).
+3. 첫 질문에서 **(A) 완전자동 기본 설정으로 바로 시작** 또는 **(B) 세부 옵션 직접 선택**을 골라 실행합니다.
 
 ### 방법 B — 에이전트 / CLI 환경 (Antigravity, Claude Code, Codex, Cursor, Gemini CLI) *(Level 6 강력 권장)*
 1. [`skills/rer/SKILL.md`](skills/rer/SKILL.md) 표준 Agent Skill을 사용하는 에이전트의 스킬 폴더에 추가합니다.
@@ -189,15 +210,19 @@ rer/
 ├── README.md                          # 영문 메인 소개
 ├── README_KO.md                       # 국문 메인 소개 (현재 문서)
 ├── LICENSE                            # Apache-2.0 라이선스
-├── CITATION.cff                       # 논문·연구 활용 시 인용 표기 메타데이터
+├── CITATION.cff                       # 논문·연구 활용 시 인용 표기 메타데이터 (ORCID · DOI 포함)
 ├── skills/
 │   └── rer/
-│       └── SKILL.md                   # Agent Skills 표준 포맷
+│       ├── SKILL.md                   # v2.0 듀얼 트랙 Agent Skill 라우터
+│       └── references/
+│           ├── track_data.md          # Track D: 실험·관측 원데이터 연구 모듈
+│           └── track_lit.md           # Track L: 문헌조사·공개데이터 연구 모듈
 ├── prompts/
-│   └── rer_master_prompt.md           # 웹 채팅 복붙용 마스터 프롬프트 (영문 + 국문)
+│   ├── rer_master_prompt.md           # 웹 채팅 복붙용 마스터 프롬프트 — Track D (영문 + 국문)
+│   └── rer_literature_prompt.md       # 웹 채팅 복붙용 마스터 프롬프트 — Track L (영문 + 국문)
 └── examples/
-    ├── sample_experiment_data.csv     # 테스트용 샘플 데이터 (커피 배전도 Agtron, TDS, EY, 관능 점수, N=21)
-    └── walkthrough_L6_to_L1.md        # Level 6 → Level 3 → Level 2 → Level 1 역추적 시연
+    ├── sample_experiment_data.csv     # 가상 모의 샘플 데이터 (데이터가 전혀 없을 때만 제한적 참고용)
+    └── walkthrough_L6_to_L1.md        # Level 6 → Level 3 → Level 2 → Level 1 축약 역추적 구조 시연
 ```
 
 ---
@@ -219,14 +244,15 @@ rer/
 ## 향후 로드맵
 
 - **v1.0.0**: 핵심 6단계 워크플로우, 역추적 루프, 듀얼 포맷(`SKILL.md` + 웹 마스터 프롬프트), 검증 완료된 샘플 시연 공개
-- **v1.1.0 (현재 버전)**: 모의 심사(Reviewer #2) 및 실제 출판 GC/MS 데이터 실전 검증 반영 — JACS 원저 문체 규칙, `M&M ↔ R&D` 1:1 소챕터, 4–5블록 루틴 분석 → 선별 종합, Level 6 3-Pass(`Conclusion → Introduction` 역방향 재정렬 + 30–50편 OA/≥3,000회 문헌 재검증 게이트), 7대 안전장치 고도화
-- **v1.2 (예정)**: 연구 분야별(생명과학, 식품·분석화학, 임상·관찰, 사회과학) 분석 기법 매핑 템플릿 및 원클릭 `.docx` + 고해상도 그래프 자동 조판 스크립트 제공
+- **v1.1.0–v1.1.1**: 모의 심사(Reviewer #2) 및 실제 출판 GC/MS 데이터 실전 검증 반영 — JACS 원저 문체 규칙, `M&M ↔ R&D` 1:1 소챕터, 4–5블록 루틴 분석 → 선별 종합, Level 6 3-Pass, 3사 모델·사고단계 권장표, 공식 Zenodo DOI 발급
+- **v2.0.0 (현재 버전)**: **듀얼 트랙 확장 (`Track D` + `Track L: 문헌조사형 연구`)** — 오리지널 실험 데이터 없는 문헌조사형 파이프라인 신규 탑재, 1-질문 빠른 시작 게이트(`완전자동 기본 설정` vs `세부 옵션 직접 선택`), 문헌 규모 프리셋(`Scale 1: 30–50편`, `Scale 2: 80–150편`, `Scale 3: 직접 입력`), IMRaD 대 서술형 수식 실측 적합도, `Full Auto` vs `Guided Gate ◆`, 9대 문헌 안전장치(핵심 문헌 병렬 전문 대조 감사·문헌유형 게이트·자기 프레임워크 투명 고지·공개 데이터셋 중복 경고), 에이전트 터미널 승인 최소화 통합 실행 규칙 반영
+- **v2.1 (예정)**: 연구 분야별(생명과학, 식품·분석화학, 임상·관찰, 사회과학) 분석 기법 매핑 템플릿 및 원클릭 `.docx`/PDF 자동 조판 스크립트 제공
 
 ---
 
 ## 저자, 소속 및 인용
 
-- **저자**: 이승훈 (Seung-Hun Lee) — **과학커피연구소 (Science Coffee Institute, SCI)**
+- **저자**: 이승훈 (Seung-Hun Lee) — **과학커피연구소 (Science Coffee Institute, SCI)** | **ORCID**: [0000-0001-7811-0523](https://orcid.org/0000-0001-7811-0523)
 - **YouTube**: [@sciencecoffeeinstitute](https://www.youtube.com/@sciencecoffeeinstitute)
 - **저장소**: [github.com/leesh45337/rer](https://github.com/leesh45337/rer)
 - **DOI**: [10.5281/zenodo.24977075](https://doi.org/10.5281/zenodo.24977075)
@@ -235,17 +261,17 @@ rer/
 
 **APA 형식**
 ```text
-Lee, S.-H. (2026). RER: Reverse Engineering Research — An Open 6-Level AI-Assisted Scientific Research Workflow (Version 1.1.1). Science Coffee Institute (SCI). https://doi.org/10.5281/zenodo.24977075
+Lee, S.-H. (2026). RER: Reverse Engineering Research — An Open Dual-Track 6-Level AI-Assisted Scientific Research Workflow (Version 2.0.0). Science Coffee Institute (SCI). https://doi.org/10.5281/zenodo.24977075
 ```
 
 **BibTeX 형식**
 ```bibtex
 @software{lee_2026_rer,
   author       = {Lee, Seung-Hun},
-  title        = {{RER: Reverse Engineering Research — An Open 6-Level AI-Assisted Scientific Research Workflow}},
+  title        = {{RER: Reverse Engineering Research — An Open Dual-Track 6-Level AI-Assisted Scientific Research Workflow}},
   year         = 2026,
   publisher    = {Zenodo},
-  version      = {1.1.1},
+  version      = {2.0.0},
   doi          = {10.5281/zenodo.24977075},
   url          = {https://doi.org/10.5281/zenodo.24977075}
 }

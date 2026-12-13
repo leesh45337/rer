@@ -1,15 +1,16 @@
 cff-version: 1.2.0
 message: "If you use the RER (Reverse Engineering Research) workflow, skill, or prompt in your research or teaching, please cite it using these metadata."
 type: software
-title: "RER: Reverse Engineering Research — An Open 6-Level AI-Assisted Scientific Research Workflow"
-abstract: "An open scientific research workflow that enables researchers to control AI involvement across six structured levels (from executable Python code at Level 1 to full journal-grade manuscript assembly with backward Introduction re-alignment and verified literature auditing at Level 6) and reverse-trace every claim back to competing interpretations, exact statistical tables, reproducible code, and raw data."
-version: "1.1.1"
+title: "RER: Reverse Engineering Research — An Open Dual-Track 6-Level AI-Assisted Scientific Research Workflow"
+abstract: "An open dual-track scientific research workflow supporting both original experimental/observational data research (Track D) and literature-based research without original laboratory data (Track L). Enables researchers to control literature scale and AI involvement across six structured levels (Level 1 executable code/queries to Level 6 audited manuscripts with backward Introduction re-alignment and live literature verification) and reverse-trace every claim back to competing interpretations/storylines, verified tables, executable scripts, and primary sources."
+version: "2.0.0"
 doi: "10.5281/zenodo.24977075"
-date-released: "2026-12-08"
+date-released: "2026-12-14"
 license: Apache-2.0
 keywords:
   - reverse-engineering-research
   - scientific-workflow
+  - literature-review-automation
   - ai-for-science
   - reproducible-research
   - human-in-the-loop
@@ -18,6 +19,7 @@ keywords:
 authors:
   - family-names: "Lee"
     given-names: "Seung-Hun"
+    orcid: "https://orcid.org/0000-0001-7811-0523"
     affiliation: "Science Coffee Institute (SCI)"
     email: "leesh45337@gmail.com"
 repository-code: "https://github.com/leesh45337/rer"

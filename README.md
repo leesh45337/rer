@@ -2,7 +2,7 @@
 
 **English** | **[한국어 (Korean)](README_KO.md)**
 
-> **Trace any AI-drafted scientific claim all the way back to competing interpretations, exact statistical tables, executable Python code, and raw data — while choosing your exact AI involvement level (`Level 1`–`Level 6`).**
+> **An open dual-track scientific research workflow (`Track D`: Original Data + `Track L`: Literature-Based Research) where researchers control AI involvement across `Level 1`–`Level 6` and reverse-trace any AI-drafted claim back to competing interpretations/storylines, verified tables, executable code/queries, and primary sources.**
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24977075.svg)](https://doi.org/10.5281/zenodo.24977075)
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
@@ -35,7 +35,28 @@ Most AI research tools force a binary choice: write nothing, or auto-generate an
      sample_experiment_data.csv  →  pandas / scipy / matplotlib script you run locally
 ```
 
-Whether you are a **senior investigator** who only wants reproducible Level 1 Python code, or an **early-career researcher** who starts at Level 6 to see how a paper hangs together and then steps backward to learn *why* every claim holds (or fails), RER puts **you** in control.
+Whether you are a **senior investigator** who only wants reproducible Level 1 Python/query scripts, or an **early-career researcher** who starts at Level 6 to see how a paper hangs together and then steps backward to learn *why* every claim holds (or fails), RER puts **you** in control.
+
+### Why Make RER Public?
+Today, scholarly publishing sits in an uneasy split: a small group of AI-literate researchers can already generate manuscripts rapidly while hiding AI use, whereas many traditional researchers still assume AI cannot write rigorous papers and continue judging careers by publication volume. RER brings this reality into the open—not to promote opaque paper generation, but to:
+1. **Confront the limits of publication-count rankings** by showing what modern prompts and agentic workflows can already accomplish transparently,
+2. **Equip early-career researchers** with a reverse-engineering scaffold (`Level 6 → Level 3 → Level 2 → Level 1`) to practice human judgment, full-text verification, and scientific reflection, and
+3. **Shift the conversation** from unenforceable bans toward graduated involvement, auditable provenance, and human epistemic accountability.
+
+---
+
+## Dual-Track Architecture (New in v2.0)
+
+RER v2.0 supports **both** experimental/observational research and literature-based research under one unified workflow—starting with a **single 1-question Fast-Start Gate**: choose **(A) Full Auto (Smart Default)** to jump straight into `Level 6` with zero setup friction, or **(B) Custom Setup** to configure scale, AI level, execution mode, language, and citation thresholds yourself.
+
+| Feature | **Track D — Original Data (`RER-Data`)** | **Track L — Literature-Based (`RER-Lit`, New in v2.0)** |
+| :--- | :--- | :--- |
+| **Starting Input** | Researcher's own 2D experimental/observational dataset (`.xlsx`/`.csv`) + optional `0–10` prior papers | **A single research topic** *(no original laboratory dataset required)* |
+| **Scale & Budget Control** | `30–50` verified refs (4–5 block statistical/multivariate Python battery) | **Scale 1 (Original Article: `30–50` refs)** / **Scale 2 (Review Paper: `80–150` refs)** / **Scale 3 (Custom budget)** |
+| **Level 6 Modes** | 3-Pass assembly + live literature audit | **Mode A: `Full Auto`** (one-shot reverse-engineering) or **Mode B: `Guided Gate`** (pauses at 3 human decision checkpoints `◆`) |
+| **Drafting Paths** | JACS Original Article prose + 1:1 `M&M ↔ R&D` subchapters | Formula-measured **Path A (IMRaD Data-Driven)** vs. **Path B (Thesis-Driven Narrative)** (`Δ ≥ 15` recommendation) |
+| **Reverse-Tracing Loop** | `L6 → L3 (interpretations) → L2 (stats tables) → L1 (Python code)` | `L6 → L4 (outline/full-text audit) → L3 (3 storylines) → L2 (issue-evidence matrix) → L1 (search queries & API code)` |
+| **Web Copy-Paste Prompt** | [`prompts/rer_master_prompt.md`](prompts/rer_master_prompt.md) | [`prompts/rer_literature_prompt.md`](prompts/rer_literature_prompt.md) |
 
 ---
 
@@ -121,9 +142,9 @@ RER ships in **two synchronized formats** so both non-coding researchers and age
 
 ### Option A — Web Chat (ChatGPT, Gemini, Claude, etc.)
 No installation or coding environment required.
-1. Open [`prompts/rer_master_prompt.md`](prompts/rer_master_prompt.md) and copy the English (or Korean) Master Prompt block.
-2. Paste it into your web chat alongside your `.csv` / `.xlsx` dataset (and optionally `1–10` reference PDFs).
-3. Answer **Step 0** (Prior papers + Starting Level 1–6) and explore up or down the loop.
+1. Open [`prompts/rer_master_prompt.md`](prompts/rer_master_prompt.md) (**Track D: Original Data**) or [`prompts/rer_literature_prompt.md`](prompts/rer_literature_prompt.md) (**Track L: Literature-Based Research**) and copy the English (or Korean) Master Prompt block.
+2. Paste it into your web chat alongside your real `.csv`/`.xlsx` dataset + `3–5` reference PDFs (Track D), or simply enter your research topic (Track L).
+3. Choose **(A) Full Auto (Smart Default)** for an immediate one-shot `Level 6` run, or **(B) Custom Setup** to select exact scale, level (`1–6`), and human checkpoints.
 
 ### Option B — Agent & CLI Environments (Antigravity, Claude Code, Codex, Cursor, Gemini CLI) *(Strongly Recommended for Full Level 6)*
 Use the standard Agent Skill in [`skills/rer/SKILL.md`](skills/rer/SKILL.md):
@@ -190,15 +211,19 @@ rer/
 ├── README.md                          # English overview (this file)
 ├── README_KO.md                       # Korean overview
 ├── LICENSE                            # Apache-2.0 License
-├── CITATION.cff                       # Academic citation metadata
+├── CITATION.cff                       # Academic citation metadata (with ORCID & Zenodo DOI)
 ├── skills/
 │   └── rer/
-│       └── SKILL.md                   # Agent Skills standard format
+│       ├── SKILL.md                   # v2.0 Dual-Track Agent Skill router
+│       └── references/
+│           ├── track_data.md          # Track D: Original Experimental/Observational Data
+│           └── track_lit.md           # Track L: Literature-Based & Public-Dataset Research
 ├── prompts/
-│   └── rer_master_prompt.md           # Copy-paste master prompt for web chat (EN + KO)
+│   ├── rer_master_prompt.md           # Copy-paste web prompt — Track D (EN + KO)
+│   └── rer_literature_prompt.md       # Copy-paste web prompt — Track L (EN + KO)
 └── examples/
-    ├── sample_experiment_data.csv     # Coffee roast (Agtron), TDS, EY & sensory dataset (N=21)
-    └── walkthrough_L6_to_L1.md        # End-to-end Level 6 → Level 3 → Level 2 → Level 1 demo
+    ├── sample_experiment_data.csv     # Synthetic mock dataset (last-resort dry run only)
+    └── walkthrough_L6_to_L1.md        # Condensed structural walkthrough (L6 → L3 → L2 → L1)
 ```
 
 ---
@@ -217,14 +242,15 @@ Click [`examples/walkthrough_L6_to_L1.md`](examples/walkthrough_L6_to_L1.md) to 
 ## Roadmap
 
 - **v1.0.0**: Core 6-level workflow, reverse-tracing loop, dual format (`SKILL.md` + web master prompt), verified coffee-science walkthrough.
-- **v1.1.0 (Current)**: Battle-tested upgrades from peer-review simulation & real published GC/MS validation — JACS Original Article prose rules, 1:1 `M&M ↔ R&D` subchapters, broad 4–5 block routine analysis → selective `Conclusion`, Level 6 3-Pass (`Conclusion → Introduction` backward re-alignment + 30–50 verified Open Access / ≥3,000-citation literature audit), and 7 epistemic safeguards.
-- **v1.2 (Planned)**: Domain-specific statistical & ML/DL method-mapping templates (wet-lab biology, food/analytical chemistry, clinical/observational, social sciences) and automated `.docx` + publication-figure export scripts.
+- **v1.1.0–v1.1.1**: Battle-tested Track D upgrades from peer-review simulation & real published GC/MS validation — JACS Original Article prose rules, 1:1 `M&M ↔ R&D` subchapters, 4–5 block routine analysis → selective `Conclusion`, Level 6 3-Pass (`Conclusion → Introduction` + 30–50 verified OA / ≥3,000-citation refs), Big 3 model/environment specs, and official Zenodo DOI.
+- **v2.0.0 (Current)**: **Dual-Track Expansion (`Track D` + `Track L: Literature-Based Research`)** — adds topic-to-manuscript literature workflow without original lab data, 1-Question Fast-Start Gate (`Full Auto Smart Default` vs. `Custom Setup`), researcher-controlled literature scale presets (`Scale 1: 30–50`, `Scale 2: 80–150`, `Scale 3: Custom`), formula-measured IMRaD vs. Thesis-Driven Narrative fitness scoring, `Full Auto` vs. `Guided Gate ◆`, 9 literature epistemic safeguards (full-text discrepancy audit, publication-type gate, self-disclosure, open-dataset redundancy warning), and consolidated agent execution to minimize terminal approval friction.
+- **v2.1 (Planned)**: Domain-specific statistical & ML/DL method-mapping templates and one-click `.docx`/PDF + publication-figure export utilities.
 
 ---
 
 ## Author, Affiliation & Citation
 
-- **Author**: Seung-Hun Lee — **Science Coffee Institute (SCI)** (*과학커피연구소*)
+- **Author**: Seung-Hun Lee — **Science Coffee Institute (SCI)** (*과학커피연구소*) | **ORCID**: [0000-0001-7811-0523](https://orcid.org/0000-0001-7811-0523)
 - **YouTube**: [@sciencecoffeeinstitute](https://www.youtube.com/@sciencecoffeeinstitute)
 - **Repository**: [github.com/leesh45337/rer](https://github.com/leesh45337/rer)
 - **DOI**: [10.5281/zenodo.24977075](https://doi.org/10.5281/zenodo.24977075)
@@ -233,17 +259,17 @@ Click [`examples/walkthrough_L6_to_L1.md`](examples/walkthrough_L6_to_L1.md) to 
 
 **APA**
 ```text
-Lee, S.-H. (2026). RER: Reverse Engineering Research — An Open 6-Level AI-Assisted Scientific Research Workflow (Version 1.1.1). Science Coffee Institute (SCI). https://doi.org/10.5281/zenodo.24977075
+Lee, S.-H. (2026). RER: Reverse Engineering Research — An Open Dual-Track 6-Level AI-Assisted Scientific Research Workflow (Version 2.0.0). Science Coffee Institute (SCI). https://doi.org/10.5281/zenodo.24977075
 ```
 
 **BibTeX**
 ```bibtex
 @software{lee_2026_rer,
   author       = {Lee, Seung-Hun},
-  title        = {{RER: Reverse Engineering Research — An Open 6-Level AI-Assisted Scientific Research Workflow}},
+  title        = {{RER: Reverse Engineering Research — An Open Dual-Track 6-Level AI-Assisted Scientific Research Workflow}},
   year         = 2026,
   publisher    = {Zenodo},
-  version      = {1.1.1},
+  version      = {2.0.0},
   doi          = {10.5281/zenodo.24977075},
   url          = {https://doi.org/10.5281/zenodo.24977075}
 }

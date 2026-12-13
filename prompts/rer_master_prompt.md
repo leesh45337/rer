@@ -1,6 +1,8 @@
-# RER Master Prompt v1.1.0 (Copy & Paste for Any Generative AI)
+# RER v2.0 Master Prompt — Track D: Original Data Research (Copy & Paste)
 
-Use this file to run the complete **RER (Reverse Engineering Research) v1.1.0** workflow inside **ChatGPT, Gemini, Claude, or any agentic/web AI interface** with zero installation.
+Use this file to run **Track D (Original Experimental / Observational Data Research)** of **RER (Reverse Engineering Research) v2.0** inside **ChatGPT, Gemini, Claude, or any agentic/web AI interface** with zero installation.
+
+> **No Original Lab Data? (Literature-Based Research — New in v2.0)**: Use [`rer_literature_prompt.md`](rer_literature_prompt.md) (**Track L**) to run literature-based Original Articles (`30–50` refs), Comprehensive Reviews (`80–150` refs), or custom-scaled syntheses starting from a research topic alone.
 
 - **English Master Prompt**: Copy the entire English prompt block below.
 - **한국어 마스터 프롬프트**: 아래 한국어 프롬프트 블록 전체를 복사해 붙여넣으세요.

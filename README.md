@@ -243,7 +243,7 @@ Click [`examples/walkthrough_L6_to_L1.md`](examples/walkthrough_L6_to_L1.md) to 
 - **v1.0.0**: Core 6-level Track D workflow, reverse-tracing loop, dual format (`SKILL.md` + web prompt), verified structural walkthrough.
 - **v1.1.0–v1.1.1**: Track D battle-tested upgrades from peer-review simulation & real published GC/MS validation — JACS Original Article prose rules, 1:1 `M&M ↔ R&D` subchapters, 4–5 block routine analysis → selective `Conclusion`, Level 6 3-Pass, Big 3 model/environment specs, and official Zenodo DOI.
 - **v2.0.0 (Current)**: **Dual-Track Expansion (`Track D` + `Track L: Literature-Based Research`)** — adds topic-to-manuscript literature workflow without original lab data, symmetrical `rer_data_prompt.md` & `rer_literature_prompt.md`, 1-Question Fast-Start Gate (`Full Auto Smart Default` vs. `Custom Setup`), literature scale presets (`Scale 1: 30–50`, `Scale 2: 80–150`, `Scale 3: Custom`), formula-measured IMRaD vs. Thesis-Driven Narrative fitness scoring, `Full Auto` vs. `Guided Gate ◆`, 9 literature epistemic safeguards (parallel full-text discrepancy audit, publication-type gate, self-disclosure, public-dataset redundancy warning), consolidated agent execution, and ORCID metadata.
-- **v2.1 (Planned)**: Domain-specific statistical & ML/DL method-mapping templates and one-click `.docx`/PDF + publication-figure export utilities.
+- **Upcoming**: Publication and archival (with official DOIs) of companion meta-research and methodological papers examining AI-assisted scientific writing, submission growth, and reverse-engineerable governance (including transparent JAIGP / open-archive releases), alongside community-driven refinements to Track D and Track L.
 
 ---
 

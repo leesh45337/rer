@@ -2,7 +2,7 @@
 
 Use this file to run **RER v2.0 Track L (Literature-Based & Public-Dataset Research)** — designed for scientific studies **without original laboratory data** — inside **Google Antigravity, OpenAI Codex, Claude Code, ChatGPT, Gemini, or Claude**.
 
-- **Original Experimental Data?**: If you have your own experimental `.xlsx`/`.csv` dataset, use [`rer_master_prompt.md`](rer_master_prompt.md) (Track D) instead.
+- **Original Experimental Data?**: If you have your own experimental `.xlsx`/`.csv` dataset, use [`rer_data_prompt.md`](rer_data_prompt.md) (**Track D**) instead.
 - **English Master Prompt**: Copy the entire English prompt block below.
 - **한국어 마스터 프롬프트**: 아래 한국어 프롬프트 블록 전체를 복사해 붙여넣으세요.
 

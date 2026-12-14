@@ -4,7 +4,7 @@
 
 > **실험·관측 원데이터 연구(`Track D`)와 원데이터 없는 문헌조사형 연구(`Track L`)를 모두 지원하는 듀얼 트랙 오픈 과학 워크플로우 — 완결된 논문 초안(`Level 6`)에서 경쟁 해석·스토리라인(`Level 3`), 검증된 통계·쟁점근거표(`Level 2`), 실행 가능한 Python·검색 코드(`Level 1`)까지 역추적하며 AI 개입 수준을 연구자가 직접 조절합니다.**
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25160426.svg)](https://doi.org/10.5281/zenodo.25160426)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25193712.svg)](https://doi.org/10.5281/zenodo.25193712)
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 [![Format: Dual (Agent Skill + Web Prompts)](https://img.shields.io/badge/Format-SKILL.md_%2B_Web_Prompts-brightgreen.svg)](#빠른-시작-듀얼-포맷)
 [![Citation: CFF](https://img.shields.io/badge/Citation-CITATION.cff-orange.svg)](CITATION.cff)
@@ -257,13 +257,13 @@ rer/
 - **저자**: 이승훈 (Seung-Hun Lee) — **과학커피연구소 (Science Coffee Institute, SCI)** | **ORCID**: [0000-0001-7811-0523](https://orcid.org/0000-0001-7811-0523)
 - **YouTube**: [@sciencecoffeeinstitute](https://www.youtube.com/@sciencecoffeeinstitute)
 - **저장소**: [github.com/leesh45337/rer](https://github.com/leesh45337/rer)
-- **DOI**: [10.5281/zenodo.25160426](https://doi.org/10.5281/zenodo.25160426)
+- **DOI**: [10.5281/zenodo.25193712](https://doi.org/10.5281/zenodo.25193712)
 - **라이선스**: [Apache License 2.0](LICENSE)
-- **인용**: 연구, 강의, 연구실 세미나에 RER 워크플로우를 활용하실 경우 공식 DOI([`10.5281/zenodo.25160426`](https://doi.org/10.5281/zenodo.25160426)), GitHub의 **"Cite this repository"** 버튼, 또는 아래 인용 형식을 그대로 복사해 사용해 주세요.
+- **인용**: 연구, 강의, 연구실 세미나에 RER 워크플로우를 활용하실 경우 공식 DOI([`10.5281/zenodo.25193712`](https://doi.org/10.5281/zenodo.25193712)), GitHub의 **"Cite this repository"** 버튼, 또는 아래 인용 형식을 그대로 복사해 사용해 주세요.
 
 **APA 형식**
 ```text
-Lee, S.-H. (2026). RER: Reverse Engineering Research — An Open Dual-Track 6-Level AI-Assisted Scientific Research Workflow (Version 2.0.0). Science Coffee Institute (SCI). https://doi.org/10.5281/zenodo.25160426
+Lee, S.-H. (2026). RER: Reverse Engineering Research — An Open Dual-Track 6-Level AI-Assisted Scientific Research Workflow (Version 2.0.1). Science Coffee Institute (SCI). https://doi.org/10.5281/zenodo.25193712
 ```
 
 **BibTeX 형식**
@@ -273,8 +273,8 @@ Lee, S.-H. (2026). RER: Reverse Engineering Research — An Open Dual-Track 6-Le
   title        = {{RER: Reverse Engineering Research — An Open Dual-Track 6-Level AI-Assisted Scientific Research Workflow}},
   year         = 2026,
   publisher    = {Zenodo},
-  version      = {2.0.0},
-  doi          = {10.5281/zenodo.25160426},
-  url          = {https://doi.org/10.5281/zenodo.25160426}
+  version      = {2.0.1},
+  doi          = {10.5281/zenodo.25193712},
+  url          = {https://doi.org/10.5281/zenodo.25193712}
 }
 ```

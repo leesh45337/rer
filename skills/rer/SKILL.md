@@ -15,7 +15,7 @@ metadata:
   orcid: "https://orcid.org/0000-0001-7811-0523"
   version: "2.0.1"
   repository: "https://github.com/leesh45337/rer"
-  doi: "10.5281/zenodo.25160426"
+  doi: "10.5281/zenodo.25193712"
 ---
 
 # RER — Reverse Engineering Research (v2.0.1 Dual-Track Router)

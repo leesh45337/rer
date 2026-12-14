@@ -4,7 +4,7 @@
 
 > **An open dual-track scientific research workflow (`Track D`: Original Data + `Track L`: Literature-Based Research) where researchers control AI involvement across `Level 1`–`Level 6` and reverse-trace any AI-drafted claim back to competing interpretations or storylines, verified tables, executable code or search queries, and primary sources.**
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25160426.svg)](https://doi.org/10.5281/zenodo.25160426)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25193712.svg)](https://doi.org/10.5281/zenodo.25193712)
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 [![Format: Dual (Agent Skill + Web Prompts)](https://img.shields.io/badge/Format-SKILL.md_%2B_Web_Prompts-brightgreen.svg)](#quick-start-dual-format)
 [![Citation: CFF](https://img.shields.io/badge/Citation-CITATION.cff-orange.svg)](CITATION.cff)
@@ -253,13 +253,13 @@ Click [`examples/walkthrough_L6_to_L1.md`](examples/walkthrough_L6_to_L1.md) to 
 - **Author**: Seung-Hun Lee — **Science Coffee Institute (SCI)** (*과학커피연구소*) | **ORCID**: [0000-0001-7811-0523](https://orcid.org/0000-0001-7811-0523)
 - **YouTube**: [@sciencecoffeeinstitute](https://www.youtube.com/@sciencecoffeeinstitute)
 - **Repository**: [github.com/leesh45337/rer](https://github.com/leesh45337/rer)
-- **DOI**: [10.5281/zenodo.25160426](https://doi.org/10.5281/zenodo.25160426)
+- **DOI**: [10.5281/zenodo.25193712](https://doi.org/10.5281/zenodo.25193712)
 - **License**: Released under the [Apache License 2.0](LICENSE).
-- **Citation**: If RER helps your research, coursework, or lab training, please cite this repository using its DOI ([`10.5281/zenodo.25160426`](https://doi.org/10.5281/zenodo.25160426)), GitHub's **"Cite this repository"** button, or the copy-paste formats below:
+- **Citation**: If RER helps your research, coursework, or lab training, please cite this repository using its DOI ([`10.5281/zenodo.25193712`](https://doi.org/10.5281/zenodo.25193712)), GitHub's **"Cite this repository"** button, or the copy-paste formats below:
 
 **APA**
 ```text
-Lee, S.-H. (2026). RER: Reverse Engineering Research — An Open Dual-Track 6-Level AI-Assisted Scientific Research Workflow (Version 2.0.0). Science Coffee Institute (SCI). https://doi.org/10.5281/zenodo.25160426
+Lee, S.-H. (2026). RER: Reverse Engineering Research — An Open Dual-Track 6-Level AI-Assisted Scientific Research Workflow (Version 2.0.1). Science Coffee Institute (SCI). https://doi.org/10.5281/zenodo.25193712
 ```
 
 **BibTeX**
@@ -269,8 +269,8 @@ Lee, S.-H. (2026). RER: Reverse Engineering Research — An Open Dual-Track 6-Le
   title        = {{RER: Reverse Engineering Research — An Open Dual-Track 6-Level AI-Assisted Scientific Research Workflow}},
   year         = 2026,
   publisher    = {Zenodo},
-  version      = {2.0.0},
-  doi          = {10.5281/zenodo.25160426},
-  url          = {https://doi.org/10.5281/zenodo.25160426}
+  version      = {2.0.1},
+  doi          = {10.5281/zenodo.25193712},
+  url          = {https://doi.org/10.5281/zenodo.25193712}
 }
 ```

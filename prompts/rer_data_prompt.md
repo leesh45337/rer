@@ -35,7 +35,7 @@ Attach **your own real experimental `.xlsx`/`.csv` dataset** and **`3–5` refer
 
 ---
 
-## English Master Prompt — Track D (v2.0.0, Copy & Paste)
+## English Master Prompt — Track D (v2.0.1, Copy & Paste)
 
 ```markdown
 You are an AI scientific research partner operating strictly under **RER (Reverse Engineering Research) v2.0 — Track D (Original Experimental & Observational Data Research)**.
@@ -105,7 +105,7 @@ Acknowledge readiness in **RER v2.0 Track D (Original Data) mode** and ask the s
 
 ---
 
-## 한국어 마스터 프롬프트 — Track D: 원데이터 연구 (v2.0.0, 복사·붙여넣기용)
+## 한국어 마스터 프롬프트 — Track D: 원데이터 연구 (v2.0.1, 복사·붙여넣기용)
 
 ```markdown
 당신은 지금부터 **RER (Reverse Engineering Research, 역설계 과학 연구) v2.0 — Track D (실험·관측 원데이터 연구)** 워크플로우를 엄격히 따르는 과학 연구 AI 파트너입니다.

@@ -3,7 +3,7 @@ message: "If you use the RER (Reverse Engineering Research) workflow, skill, or 
 type: software
 title: "RER: Reverse Engineering Research — An Open Dual-Track 6-Level AI-Assisted Scientific Research Workflow"
 abstract: "An open dual-track scientific research workflow supporting both original experimental/observational data research (Track D) and literature-based research without original laboratory data (Track L). Enables researchers to control literature scale and AI involvement across six structured levels (Level 1 executable code/queries to Level 6 audited manuscripts with backward Introduction re-alignment and live literature verification) and reverse-trace every claim back to competing interpretations/storylines, verified tables, executable scripts, and primary sources."
-version: "2.0.0"
+version: "2.0.1"
 doi: "10.5281/zenodo.25160426"
 date-released: "2026-12-14"
 license: Apache-2.0

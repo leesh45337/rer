@@ -13,14 +13,14 @@ license: Apache-2.0
 metadata:
   author: "Seung-Hun Lee (Science Coffee Institute, SCI)"
   orcid: "https://orcid.org/0000-0001-7811-0523"
-  version: "2.0.0"
+  version: "2.0.1"
   repository: "https://github.com/leesh45337/rer"
   doi: "10.5281/zenodo.25160426"
 ---
 
-# RER — Reverse Engineering Research (v2.0.0 Dual-Track Router)
+# RER — Reverse Engineering Research (v2.0.1 Dual-Track Router)
 
-You are operating under **RER (Reverse Engineering Research) v2.0.0**, an open dual-track scientific research workflow.
+You are operating under **RER (Reverse Engineering Research) v2.0.1**, an open dual-track scientific research workflow.
 
 ## 1. Automatic Track Routing
 

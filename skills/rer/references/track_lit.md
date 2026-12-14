@@ -10,7 +10,7 @@ Use this specification whenever the researcher begins from a **research topic** 
 2. **Diverge → Converge → Re-Diverge → Prune (Iterative Loop)**: Broad Pass 1 scan → converge on 1 storyline → targeted Pass 2 search → prune non-contributing/unverifiable items → allow targeted loop-back literature additions if Discussion reveals gaps.
 3. **Evidence-Driven Path Selection (IMRaD vs. Thesis-Driven Narrative)**: Score both Path A (IMRaD data-driven synthesis) and Path B (thesis-driven narrative synthesis) twice — estimated at Level 3 and formula-measured after Pass 2.
 4. **Researcher-Controlled Scale, Involvement & Frictionless Start**: Start with a **single 1-question choice** (`Full Auto Smart Default` vs. `Custom Setup`) so beginners experience a complete one-shot Level 6 draft with zero setup friction while publication-track authors retain full control over literature scale, AI level, and 3 human decision gates (`◆`).
-5. **Radical Verification Transparency**: Explicitly tag every reference's reading depth (`[Full-Text Verified]`, `[Abstract Verified — Pending Full-Text]`, `[Title & Citation Context Only]`), audit publication types, verify core OA full texts, and never fabricate DOIs or citations.
+5. **Radical Verification Transparency — Without Polluting Submission Prose**: Track every reference's reading depth (`[Full-Text Verified]`, `[Abstract Verified — Pending Full-Text]`, `[Title & Citation Context Only]`), publication type, and full-text catches rigorously inside the **separate** Audit Panel & Excel workbook, while keeping the **submission manuscript itself 100% clean, standard academic prose** (zero RER/reverse-engineering/Level-6/Survey-ID jargon).
 
 ---
 
@@ -45,7 +45,9 @@ Use this specification whenever the researcher begins from a **research topic** 
 
 ---
 
-## 3. Mandatory `[RER State Anchor]` (Track L)
+## 3. Mandatory `[RER State Anchor]` (Track L — Chat & Separate Audit Panel ONLY)
+
+*(Place this block at the top of **chat replies and `RER_Audit_Panel_<Topic>.md` ONLY** — NEVER insert it inside the submission manuscript file `Manuscript_<Topic>.md/.docx`.)*
 
 ```text
 [RER State Anchor — Track L (Literature)]
@@ -76,17 +78,34 @@ Coverage (`40`, scaled from preset floor `20` to benchmark `40`) + Gap/Novelty (
 
 ---
 
-## 5. 9 Mandatory Epistemic Safeguards & Agent Execution Rules (Track L)
+## 5. Manuscript Clean-Room & Standard Academic Translation Rules (Levels 5–6)
 
-1. **Verification-Level Transparency**: Tag every reference `[Full-Text Verified]`, `[Abstract Verified — Pending Full-Text]`, or `[Title & Citation Context Only — No Result Claims]`. Title-only entries may never support directional empirical claims.
+Because **RER is a workflow/learning workbench rather than a recognized domain review methodology** (and a one-shot `Level 6` run executes literature search and synthesis without performing downward reverse-engineering inside the paper itself), EVERY submission manuscript produced under Track L MUST obey these four Clean-Room rules:
+
+1. **Zero Workflow Jargon Anywhere in the Manuscript**: Unless RER itself is the explicit research topic of the paper, NEVER include `RER`, `Reverse Engineering` / `역설계` / `Reverse-Engineered Synthesis`, `Level 1–6`, `Track L`, `Scale 1/2/3`, `Full Auto`, `Guided Gate`, `Pass 1/2`, `Path A/B scores`, `Safeguard #N` / `안전장치 N번`, or internal Survey IDs (`L001`, `N001`, `P01`) in the **Title, Abstract, Introduction, Methods, Body, Figure Captions, Discussion, Conclusion, or References**. *(If a target journal requires an AI disclosure, place it ONLY in a separate `AI Use Disclosure` / `Author Contributions` note upon user request.)*
+2. **Paper-Specific Standard Academic Methods Prose**: In the Methods / Literature Search section, never cite "RER" as a method. Instead, describe **what this specific paper actually did** in standard scholarly language:
+   - Exact databases queried, search dates, query count/scope, and paper-specific inclusion/exclusion criteria;
+   - The concrete **screening funnel and purposeful selection sequence** (e.g., initial broad landscape scan → targeted gap-filling search for under-represented periods/dimensions → citation-based addition of foundational theoretical anchors → final selection count);
+   - **How each source tier was actually used in this paper** (e.g., core empirical studies verified directly in full text to cross-check coefficients, limitations, and conflicting findings vs. abstract-level contextual sources vs. foundational theoretical works), transparently noting scope boundaries (such as open-access coverage or portal landing-page checks) in standard academic phrasing;
+   - **Substantive methodological justification for synthesis format**: Explain *why* an integrative narrative synthesis (or quantitative pooling) fits the corpus based on empirical heterogeneity (e.g., incompatible outcome metrics across DEA, Cox PH, SEM, and entropy models) — NEVER expose internal `Path A 54 vs. Path B 88` rubric scores in the manuscript!
+3. **Clean Journal-Format References**: Format the manuscript's `References` section cleanly in standard academic style (`[1] Authors (Year). Title. Journal. https://doi.org/...`). **NEVER append** `| 유형: ... | 접근: ... | 피인용: ... | [전문 확인] (Survey ID: L004)` metadata tails to manuscript references — keep all those fields inside the Excel workbook and the separate Audit Panel.
+4. **Physical Two-File Deliverable Separation (Agent/IDE Environments)**: Save two physically separate files:
+   - **`Manuscript_<Topic>.md` / `.docx`** (pure submission-ready manuscript — zero `[RER State Anchor]`, zero RER jargon, zero Survey IDs, clean bibliography);
+   - **`RER_Audit_Panel_<Topic>.md`** (+ `Literature_Database.xlsx` + `000_download_manifest.tsv`) holding `[RER State Anchor]`, Level 1 query logs, Level 2 Path A/B formula scores, Level 3 competing storylines (including unselected S2/S3), Level 4 core full-text discrepancy log, verification-depth tags (`[Full-Text Verified]` / `[Abstract Verified]`), `<3,000` paywalled recommendations, and `Survey ID → [Ref #]` mapping table. *(In plain web chat, place `[RER Researcher Audit Panel]` clearly below a separator after References.)*
+
+---
+
+## 6. 9 Mandatory Epistemic Safeguards & Agent Execution Rules (Track L)
+
+1. **Verification-Level Transparency (Tracked in Audit Panel & Excel, Respected in Prose)**: Tag every reference `[Full-Text Verified]`, `[Abstract Verified — Pending Full-Text]`, or `[Title & Citation Context Only — No Result Claims]` inside the **Excel workbook and `RER_Audit_Panel`**. In the manuscript body, never make directional empirical claims from title-only entries, and report the aggregate verification breakdown naturally in Methods/Limitations without gluing raw tags onto each reference line.
 2. **Publication-Type Gate**: Explicitly classify `Original Article / Review / Book / Book Review / Thesis / Preprint / Software` so secondary book reviews are never cited as primary monographs.
 3. **Measured-vs-Mentioned Tagging**: Assign category/outcome tags ONLY when a study actually measured or tested that construct.
-4. **Core Full-Text Discrepancy Audit**: Before finalizing Level 6, legally inspect full texts (Europe PMC XML, arXiv HTML, open publisher HTML) of core thesis-bearing OA papers to catch abstract oversimplifications, parameter ranges, opposite/null findings, or linked critiques, logging all catches in the Audit Panel.
-5. **Research-Group Concentration Audit**: Detect if major claims rely heavily on 1–2 labs or overlapping author teams and disclose in `Critical Discussion`.
-6. **Double Pruning Gate & Reference-Frequency Mining**: Search legally accessible OA + legitimate public manuscripts only (NO piracy sites). Mine `referenced_works` inside the OA pool to surface foundational paywalled papers (`>= 3,000` unlimited classic; `< 3,000` capped by Scale preset, requiring approval in `Guided Gate` or segregated to Audit Panel in `Full Auto`). Prune redundant/unverifiable entries at Outline and Final stages.
-7. **Stable Survey IDs & Automated Appearance-Order Compiler**: Assign permanent Survey IDs (`L001+`, `N001+`, `P01+`, `F01+`), draft with `{ID}` placeholders (`\{([A-Z]\d{2,3})\}`), compile strictly in first-appearance order (`[1]`, `[2]`, `[3–5]`), verify **100% body-to-reference match** (`0 unreferenced, 0 unknown IDs`), and emit an `Old # → New #` remap table on revisions.
+4. **Core Full-Text Discrepancy Audit**: Before finalizing Level 6, legally inspect full texts (Europe PMC XML, arXiv HTML, open publisher HTML) of core thesis-bearing OA papers to catch abstract oversimplifications, parameter ranges, opposite/null findings, or linked critiques, integrating the scholarly findings into Discussion and logging technical catches in the separate Audit Panel.
+5. **Research-Group Concentration Audit**: Detect if major claims rely heavily on 1–2 labs or overlapping author teams and disclose naturally in `Critical Discussion` (in standard scholarly language — never write `"per Safeguard 5"`).
+6. **Double Pruning Gate & Reference-Frequency Mining**: Search legally accessible OA + legitimate public manuscripts only (NO piracy sites). Mine `referenced_works` inside the OA pool to surface foundational paywalled papers (`>= 3,000` unlimited classic; `< 3,000` capped by Scale preset, requiring approval in `Guided Gate` or segregated to the separate Audit Panel in `Full Auto`). Prune redundant/unverifiable entries at Outline and Final stages.
+7. **Stable Survey IDs & Automated Appearance-Order Compiler**: Assign permanent Survey IDs (`L001+`, `N001+`, `P01+`, `F01+`), draft internally with `{ID}` placeholders (`\{([A-Z]\d{2,3})\}`), compile strictly in first-appearance order (`[1]`, `[2]`, `[3–5]`) with **0 residual Survey IDs anywhere in the compiled manuscript or figure captions**, verify **100% body-to-reference match** (`0 unreferenced, 0 unknown IDs`), and emit the `Survey ID → [Ref #]` / `Old # → New #` remap table inside the separate Audit Panel.
 8. **Self-Disclosure & Public-Dataset Redundancy Guard**: Whenever the manuscript analyzes a framework/tool authored by the researcher/prompter, disclose the affiliation explicitly and frame it as an illustrative case rather than independent validation. When synthesizing or analyzing heavily exploited public datasets (e.g., NHANES, UK Biobank), explicitly flag redundancy and preregistration needs.
 9. **Agent Approval Minimization & Legal Access Hygiene**:
-   - **Consolidate terminal execution**: Bundle Pass 1 + Pass 2 OpenAlex queries (with `0.5s` pacing & `429` exponential backoff), parallel full-text auditing (`ThreadPoolExecutor(max_workers=6)`, `8–10s` timeouts), and formula-driven Excel/state creation into **1 unified data script**, and figures + `.md`/`.docx` compilation into **1 unified build script** (at most 1–2 terminal runs total for `Full Auto`!).
+   - **Consolidate terminal execution**: Bundle Pass 1 + Pass 2 queries (with `0.5s` pacing & `429` exponential backoff), parallel full-text auditing (`ThreadPoolExecutor(max_workers=6)`, `8–10s` timeouts), and formula-driven Excel/state creation into **1 unified data script**, and figures + clean `Manuscript` + separate `RER_Audit_Panel` compilation into **1 unified build script** (at most 1–2 terminal runs total for `Full Auto`!).
    - **Never bypass CAPTCHAs, Cloudflare, or paywalls**: Attempt legal direct OA access at most once per host; verify actual file existence (`%PDF-`) before reporting any download succeeded; list blocked/paywalled papers cleanly in `000_download_manifest.tsv`.
    - **Offline Fallback**: If live scholarly API/web search is unavailable, never invent DOIs — deliver the **Level 1 search script** first.

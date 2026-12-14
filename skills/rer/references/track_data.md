@@ -37,7 +37,9 @@ Use this specification whenever the researcher brings an original dataset (`.xls
 
 ---
 
-## 3. Mandatory `[RER State Anchor]` (Track D)
+## 3. Mandatory `[RER State Anchor]` (Track D — Chat & Separate Audit Panel ONLY)
+
+*(Place this block at the top of **chat replies and `RER_Audit_Panel_<Topic>.md` ONLY** — NEVER insert it inside the submission manuscript file `Manuscript_<Topic>.md/.docx`.)*
 
 ```text
 [RER State Anchor — Track D (Original Data)]
@@ -64,7 +66,7 @@ Use this specification whenever the researcher brings an original dataset (`.xls
 
 ## 5. Academic Prose Rules & 8 Epistemic Safeguards (Track D)
 
-- **Anti-AI-Slop Prose (Levels 5–6)**: Single narrative Abstract paragraph; **NO `H1/H2/H3` bulleted hypothesis lists**; **NO raw `snake_case` CSV column names** in prose/tables; **NO leaked RER jargon** inside manuscript body; strict **1:1 `M&M (2.x) ↔ R&D (3.x)`** subchapters with `≥ 1` verified Table or Figure each; all audit details isolated in **`[RER Researcher Audit Panel]`** after References via subtle superscripts (`†1`, `†2`, ...).
+- **Manuscript Clean-Room & Anti-AI-Slop Prose (Levels 5–6)**: Write like a human scientist submitting to a top journal — single narrative Abstract paragraph; **NO `H1/H2/H3` bulleted hypothesis lists**; **NO raw `snake_case` CSV column names** in prose/tables; **ZERO leaked RER/workflow jargon** (`RER`, `Reverse Engineering`, `Level 1–6`, `Track D`, `Path A/B/C`, `Safeguard #N`, `[RER State Anchor]`) anywhere in Title, Abstract, M&M, R&D, Figure Captions, Conclusion, or References (describe the actual experimental design, statistical battery, and validation criteria in standard domain methodology prose!). Enforce strict **1:1 `M&M (2.x) ↔ R&D (3.x)`** subchapters with `≥ 1` verified Table or Figure each, clean journal-format References (zero metadata tails), and **physically separate** `Manuscript_<Topic>.md/.docx` from `RER_Audit_Panel_<Topic>.md` in agent environments (or below References in web chat via subtle superscripts `†1`, `†2`, ...).
 - **Mandatory `[RESEARCHER CHECK REQUIRED]` Triggers**:
   1. Borderline significance ($0.04 \le p \le 0.10$),
   2. Small sample size ($n < 5$ in any group/cell),
